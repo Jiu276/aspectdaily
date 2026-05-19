@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aspect Daily - Your gateway to insightful articles, product reviews, and platform recommendations.">
+  <title>Aspect Daily - Your Gateway to Digital Excellence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Aspect<span>Daily</span></a>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav>
+        <ul class="nav-main">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li class="has-dropdown">
+            <a href="#" class="nav-link">Categories</a>
+            <ul class="dropdown">
+              <li><a href="category.html?cat=technology">Technology</a></li>
+              <li><a href="category.html?cat=lifestyle">Lifestyle</a></li>
+              <li><a href="category.html?cat=travel">Travel</a></li>
+              <li><a href="category.html?cat=health">Health &amp; Wellness</a></li>
+              <li><a href="category.html?cat=business">Business</a></li>
+            </ul>
+          </li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <h1>Welcome to Aspect Daily</h1>
+        <p>Discover insightful articles, product reviews, and platform recommendations</p>
+        <a href="#latest-articles" class="btn btn-primary">Explore Articles</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured Articles</h2>
+        </div>
+        <div id="featured-articles" class="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="latest-articles">
+      <div class="container">
+        <div class="section-header">
+          <h2>Latest Articles</h2>
+        </div>
+        <div class="filter-tabs">
+          <button class="filter-tab active" data-category="All">All</button>
+          <button class="filter-tab" data-category="Technology">Technology</button>
+          <button class="filter-tab" data-category="Lifestyle">Lifestyle</button>
+          <button class="filter-tab" data-category="Travel">Travel</button>
+          <button class="filter-tab" data-category="Health">Health</button>
+          <button class="filter-tab" data-category="Business">Business</button>
+        </div>
+        <div id="articles-grid" class="articles-grid"></div>
+        <div id="pagination" class="pagination"></div>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="container">
+        <h2>Stay Updated</h2>
+        <p>Get the latest articles and product reviews delivered to your inbox</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email" required aria-label="Email address">
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Aspect<span>Daily</span></a>
+          <p>Your trusted source for insightful articles, product reviews, and platform recommendations.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="category.html?cat=technology">Technology</a></li>
+            <li><a href="category.html?cat=lifestyle">Lifestyle</a></li>
+            <li><a href="category.html?cat=travel">Travel</a></li>
+            <li><a href="category.html?cat=health">Health</a></li>
+            <li><a href="category.html?cat=business">Business</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="contact.html">Support</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Aspect Daily. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/articles-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
